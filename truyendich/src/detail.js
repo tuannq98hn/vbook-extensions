@@ -29,7 +29,7 @@ function execute(url) {
     return Response.success({
         name: doc.select("main h1").first().text(),
         author: author,
-        cover: doc.select("meta[property=og:image]").attr("content"),
+        cover: absUrl(doc.select("main img[data-fallback]").attr("src")),
         description: doc.select("main section .prose").first().html(),
         detail: lines.join("<br>"),
         url: url,
