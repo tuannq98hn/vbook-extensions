@@ -1,4 +1,4 @@
-let BASE_URL = "https://truyendich.us";
+let BASE_URL = "https://truyendich.store";
 try {
     if (DOMAIN) {
         BASE_URL = DOMAIN;

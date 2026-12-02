@@ -2,11 +2,11 @@
   "metadata": {
     "name": "TruyệnDịch AI",
     "author": "SV",
-    "version": 4,
-    "source": "https://truyendich.us",
+    "version": 5,
+    "source": "https://truyendich.store",
     "description": "Đọc truyện chữ trên trang TruyenDichAI",
     "locale": "vi_VN",
-    "regexp": "(https?://)?(www\\.)?truyendich\\.(us|space)/doc-truyen/[^/]+/?",
+    "regexp": "(https?://)?(www\\.)?truyendich\\.(store|us|space)/doc-truyen/[^/]+/?",
     "language": "javascript",
     "type": "novel",
     "nsfw": false,
@@ -24,7 +24,7 @@
   "config": {
     "DOMAIN": {
       "title": "Domain",
-      "default": "https://truyendich.us",
+      "default": "https://truyendich.store",
       "mode": "input",
       "format": "text"
     },
