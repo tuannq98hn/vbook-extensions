@@ -1,4 +1,4 @@
-let BASE_URL = "https://vinahentai.mom";
+let BASE_URL = "https://vinahentai.love";
 try {
     if (DOMAIN) {
         BASE_URL = DOMAIN;

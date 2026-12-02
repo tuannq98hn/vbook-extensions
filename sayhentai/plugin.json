@@ -2,8 +2,8 @@
   "metadata": {
     "name": "SayHentai",
     "author": "SV",
-    "version": 2,
-    "source": "https://sayhentai.cool",
+    "version": 3,
+    "source": "https://sayhentai.site",
     "description": "Đọc truyện tranh trên trang SayHentai",
     "locale": "vi_VN",
     "regexp": "(https?://)?(www\\.)?sayhentai\\.[a-z]+/truyen/[^/]+\\.html",
@@ -23,7 +23,7 @@
   "config": {
     "DOMAIN": {
       "title": "Domain",
-      "default": "https://sayhentai.cool",
+      "default": "https://sayhentai.site",
       "mode": "input",
       "format": "text"
     }

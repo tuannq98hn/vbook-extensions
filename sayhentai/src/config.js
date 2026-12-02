@@ -1,4 +1,4 @@
-let BASE_URL = "https://sayhentai.cool";
+let BASE_URL = "https://sayhentai.site";
 try {
     if (DOMAIN) {
         BASE_URL = DOMAIN;
